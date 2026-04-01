@@ -3,7 +3,6 @@
 A small browser prototype about a dog and owner fighting the leash while chasing different goals.
 
 ## Run
-- Open [index.html](/Users/premi/Desktop/walksies/index.html) directly in a browser, or
 - From this folder run `python3 -m http.server 8000` and visit `http://localhost:8000`
 
 ## Controls
